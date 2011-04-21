@@ -1,0 +1,12 @@
+h2. JsonPullParserについて (for v1.0)
+
+JsonPullParserは、JSONを逐次解釈するPullParser "本体":https://github.com/vvakame/JsonPullParser/blob/master/jsonpullparser-core/src/main/java/net/vvakame/util/jsonpullparser/JsonPullParser.java と APT(JSR269 AnnotationProcessingTool) を組み合わせたライブラリです。
+Annotationと組み合わせることで、簡単にJSONとJavaのクラスをマッピングすることができます。
+
+* 小さなライブラリ
+** 実行時に必要なのは、JsonPullParser本体を含む jsonpullparser-core-X.X.jar のみです。
+* JSONの逐次解釈
+** JSON全体を読み終わる前に、読み終わった部分のインスタンスを受け取ることができます。
+* 複数のプラットフォームで動きます
+** Androidとappengineで動作しています。
+
