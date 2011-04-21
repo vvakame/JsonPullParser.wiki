@@ -41,6 +41,12 @@ h2. オプション
 ** decamelize
 *** JsonModelの同名パラメータと同様。ただしJsonModelの指定より優先される。
 
+* アノテーションプロセッサ本体 (Eclipseより設定)
+** JsonPullParserClassPostfix
+*** 自動生成するクラスのポストフィクスを指定できます。デフォルトは"Gen"。
+** JsonPullParserDebug
+*** アノテーションプロセッサの動作時、デバッグ出力を行うかを指定します。出力させるときは"true"を指定。
+
 h2. 対応している型
 
 * プリミティブ型全て
@@ -57,6 +63,9 @@ h2. 対応している型
 
 h2. TokenConverter
 
-
+"実装例":https://github.com/vvakame/JsonPullParser/blob/master/jsonpullparser-usage/src/main/java/net/vvakame/sample/converter/IntFlattenConverter.java#L32
 
 h2. maven
+
+"設定例":https://github.com/vvakame/JsonPullParser/blob/master/jsonpullparser-usage/pom.xml
+"mavenリポジトリ":https://github.com/vvakame/JsonPullParser/blob/5f146f731058a2aa9e64368ac24a3964e210d753/jsonpullparser-usage/pom.xml#L18
