@@ -10,6 +10,10 @@ Annotationと組み合わせることで、簡単にJSONとJavaのクラスを�
 * 複数のプラットフォームで動きます
 ** Androidとappengineで動作しています。
 
+h2. 入手先
+
+"ダウンロード":https://github.com/vvakame/JsonPullParser/downloads もしくは maven
+
 h2. コード例
 
 "Twitterのpublic_timelineのJSON用モデル":https://github.com/vvakame/JsonPullParser/blob/master/jsonpullparser-android-sample/src/net/vvakame/twitter/Tweet.java
