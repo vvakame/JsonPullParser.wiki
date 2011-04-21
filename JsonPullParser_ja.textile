@@ -10,3 +10,53 @@ Annotationと組み合わせることで、簡単にJSONとJavaのクラスを�
 * 複数のプラットフォームで動きます
 ** Androidとappengineで動作しています。
 
+h2. コード例
+
+"Twitterのpublic_timelineのJSON用モデル":https://github.com/vvakame/JsonPullParser/blob/master/jsonpullparser-android-sample/src/net/vvakame/twitter/Tweet.java
+"利用例:ツイートの逐次表示":https://github.com/vvakame/JsonPullParser/blob/master/jsonpullparser-android-sample/src/net/vvakame/jsonpullparser/android/sample/MainActivity.java
+
+h2. Eclipse設定例
+
+!https://github.com/vvakame/JsonPullParser/raw/gh-pages/resources/jpp01.png(Eclipse設定1)!
+!https://github.com/vvakame/JsonPullParser/raw/gh-pages/resources/jpp02.png(Eclipse設定2)!
+
+h2. オプション
+
+* JsonModel アノテーション
+** treatUnknownKeyAsError
+*** true の場合 未知のKeyを持つJSONを読み込ませた場合、例外を発生させる。
+*** false の場合 未知のKeyを持つJSONを読み込ませた場合、読み捨てを行い、無視する。
+** decamelize
+*** true の場合 foo_bar というJSONに対して fooBar という変数を対応させる。
+*** false の場合 JSONのKeyと全く同じ名前の変数と対応させる。
+* JsonKey アノテーション
+** value
+*** 対応させるJSONのKey名を指定する 省略した場合はフィールド名と同じ。
+** converter
+*** デフォルトで対応していないクラスや複雑な解析を行いたい場合、パース処理をカスタマイズできる。TokenConverterの拡張クラスの.classを指定する。
+** in
+*** JSONを読み込むとき、このフィールドを有効にするかどうか。デフォルト有効。
+** out
+*** JSONを書きだすとき、このフィールドを有効にするかどうか。デフォルト有効。
+** decamelize
+*** JsonModelの同名パラメータと同様。ただしJsonModelの指定より優先される。
+
+h2. 対応している型
+
+* プリミティブ型全て
+* プリミティブ型のラッパクラス全て
+* String
+* Date
+* Enum
+* JsonHash
+* JsonArray
+* @JsonModel で修飾されているクラス
+* 上記のList
+
+配列(Array)は対応していません。
+
+h2. TokenConverter
+
+
+
+h2. maven
