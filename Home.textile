@@ -1,3 +1,0 @@
-h1. JsonPullParserについて
-
-JsonPullParserは、JSONを逐次解釈するPullParser "https://github.com/vvakame/JsonPullParser/blob/master/jsonpullparser-core/src/main/java/net/vvakame/util/jsonpullparser/JsonPullParser.java":本体 と
