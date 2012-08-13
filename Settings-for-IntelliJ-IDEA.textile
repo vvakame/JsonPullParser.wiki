@@ -1,0 +1,28 @@
+h3. Preparation
+
+* download jsonpullparser-core-X.X.X.jar and jsonpullparser-apt-X.X.X.jar
+* add library path to jsonpullparser-core-X.X.X.jar at the project settings.
+
+h3. Annotation Processor Setting
+
+# open Preference window via...
+** Windows : File > Preference
+** Mac : IntelliJ IDEA > Preference
+# select menu : Compiler > Annotation Processor
+# set items as bellow, and push *OK* button.
+
+|_. item|_. value|
+|Enable Annotation Processing | check on |
+|Processor Path | /path/to/jsonpullpareser-apt-X.X.X.jar|
+|Annotation Processors / Processor FQN | net.vvakame.util.jsonpullparser.factory.JsonAnnotationProcessor|
+|Annotation Processors / Processor Options | JsonPullParserClassPostfix=Generated (For example. You can set postfix name as you like.)|
+|Processed Modules / Generated Source Directory Name | .apt_generated (For example. You can set directory as you like.)|
+
+h3. Generating Source
+
+After creating Model classes, you can generate json parsing classes by processor.
+
+# select menu
+** Windows / Mac : Build > Rebuild Project
+
+Then you can find json parsing classes under the directory you pointed at *Processed Modules / Generated Source Directory Name*.
