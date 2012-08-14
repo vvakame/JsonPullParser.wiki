@@ -24,6 +24,8 @@ h2. Eclipse設定例
 !https://github.com/vvakame/JsonPullParser/raw/gh-pages/resources/jpp01.png(Eclipse設定1)!
 !https://github.com/vvakame/JsonPullParser/raw/gh-pages/resources/jpp02.png(Eclipse設定2)!
 
+"IntelliJ IDEA用の設定":Settings-for-IntelliJ-IDEA
+
 h2. オプション
 
 * JsonModel アノテーション
