@@ -18,11 +18,26 @@ h3. Annotation Processor Setting
 |Annotation Processors / Processor Options | JsonPullParserClassPostfix=Generated (For example. You can set postfix name as you like.)|
 |Processed Modules / Generated Source Directory Name | .apt_generated (For example. You can set directory as you like.)|
 
+!https://github.com/vvakame/JsonPullParser/raw/gh-pages/resources/jpp-idea01.png(IntelliJ IDEA Setting 1)!
+
+h3. Add generated files into build path as product path
+
+# open project structure via ...
+** Windows/Mac : File > Project Structure
+# select modules menu
+# select sources tab
+# select Generated Source Directory (.apt_generated for example)
+# set it as sources
+
+!https://github.com/vvakame/JsonPullParser/raw/gh-pages/resources/jpp-idea02.png(IntelliJ IDEA Setting 2)!
+
 h3. Generating Source
 
 After creating Model classes, you can generate json parsing classes by processor.
 
 # select menu
 ** Windows / Mac : Build > Rebuild Project
+
+!https://github.com/vvakame/JsonPullParser/raw/gh-pages/resources/jpp-idea03.png(IntelliJ IDEA Setting 3)!
 
 Then you can find json parsing classes under the directory you pointed at *Processed Modules / Generated Source Directory Name*.
