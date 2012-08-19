@@ -1,0 +1,35 @@
+h2. TokenConverterの目的
+
+TokenConverterは、フィールドのマッピング処理をカスタマイズしたい場合に使用します。
+JsonPullParserはJSONが対応する基本的なデータ型に対応し、自動でマッピング処理コードを生成しますが、場合によってはマッピング処理を自作したい場合があります。
+
+例
+* ISO-8601形式の日付表現文字列を java.util.Date クラスにマッピングしたい
+* 同一のフィールドに対して、場合によって配列が来たり文字列が来たりする謎APIと連携したい
+
+h2. TokenConverterの適用範囲
+
+TokenConverterは特定のフィールドの内容について、マッピング処理をカスタマイズします。
+実行時に動的にフィールドのkey名を変更したり特定のフィールドのシリアライズを行わないようにするには、 "JsonModel":https://github.com/vvakame/JsonPullParser/blob/master/jsonpullparser-core/src/main/java/net/vvakame/util/jsonpullparser/annotation/JsonModel.java アノテーションのbuilderオプションをtrueに設定しビルドすることで生成されるHogeJsonMetaクラスを使用してください。
+
+h2. 実装方法
+
+TokenConverterクラスを継承し実装します。
+* GenericsにはこのコンバーターがマッピングするPOJOのフィールドの型を指定
+* public static HogeConverter getInstance() メソッドを実装
+** getInstance()で取得できるインスタンスはSingletonでも都度生成でもいいですが、parseメソッドやencodeNullToNullメソッドが再利用可能であるように配慮してください
+* parse(JsonPullParser parser,OnJsonObjectAddListener listener)メソッドの実装
+** 基本的には、parserからJSONのトークンを一つ取得して自前のパース処理を行いreturnする、というコードになります
+** listenerは逐次処理が必要な場合にonAddメソッドを呼んでください。逐次処理を行わない場合、listenerは無視してしまって構いません。
+* encodeNullToNull(Writer writer, Date obj)メソッドの実装
+** writerに出力を書き込む際は、writeメソッドなどを直接呼び出すのではなく、 "JsonUtil":https://github.com/vvakame/JsonPullParser/blob/master/jsonpullparser-core/src/main/java/net/vvakame/util/jsonpullparser/util/JsonUtil.java に用意されているputメソッドなどを使用すると実装が容易になります。
+
+h2. 使用方法
+
+対象となるPOJOのフィールドのJsonKeyアノテーションに作成したTokenConverterを設定します。
+<pre><code>@JsonKey(converter = HogeConveter.class)
+private String value;</code></pre>
+
+notextile.  <!-- 
+TODO 実装例/サンプルコード の追加
+-->
