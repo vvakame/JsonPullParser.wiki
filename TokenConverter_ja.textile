@@ -30,6 +30,7 @@ h2. 使用方法
 <pre><code>@JsonKey(converter = HogeConveter.class)
 private String value;</code></pre>
 
-notextile.  <!-- 
-TODO 実装例/サンプルコード の追加
--->
+h2. 実装例
+
+* "IntFlattenConverter":https://github.com/vvakame/JsonPullParser/blob/master/jsonpullparser-usage/src/main/java/net/vvakame/sample/converter/IntFlattenConverter.java
+ネストした数値配列のJSONを、List<Integer>のフィールドにマッピングします。
