@@ -20,5 +20,83 @@
 
 
 ### Ⅲ:パーサー用モデルクラスの作成
+以下のようなパーサのモデルとなるクラスを作成します。
+<pre><code>package jpp.sample;
+
+import net.vvakame.util.jsonpullparser.annotation.JsonKey;
+import net.vvakame.util.jsonpullparser.annotation.JsonModel;
+
+@JsonModel       //･･･1
+public class Person {
+
+	@JsonKey(decamelize = true)    //･･･2
+	private String name;
+
+	@JsonKey(decamelize = true)
+	private int age;
+
+	@JsonKey(decamelize = true)
+	private String gende;
+
+        //･･･3
+	/**
+	 * @return the name
+	 */
+	public String getName() {
+		return name;
+	}
+
+	/**
+	 * @param name the name to set
+	 */
+	public void setName(String name) {
+		this.name = name;
+	}
+
+	/**
+	 * @return the age
+	 */
+	public int getAge() {
+		return age;
+	}
+
+	/**
+	 * @param age the age to set
+	 */
+	public void setAge(int age) {
+		this.age = age;
+	}
+
+	/**
+	 * @return the gende
+	 */
+	public String getGende() {
+		return gende;
+	}
+
+	/**
+	 * @param gende the gende to set
+	 */
+	public void setGende(String gende) {
+		this.gende = gende;
+	}
+
+	
+}
+
+</code></pre>
+
+対象となるJSONの例
+<pre><code>{
+	"name": "山田太郎",
+	"age": 25,
+	"gender": "男"
+}
+</pre><code>
+
+1. 作成するクラスに@JsonModelを付ける。
+2. 対象となるJSONのキーと同名のプロパティを作成し、@JsonKeyを付ける。
+3. setter及びgetterを作成する
+
 ### Ⅳ:EclipseでAnnotationProcessingの設定
 ### Ⅴ:生成されたファイルの確認
