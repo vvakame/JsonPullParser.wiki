@@ -21,7 +21,7 @@
 
 ### Ⅲ:パーサー用モデルクラスの作成
 以下のようなパーサのモデルとなるクラスを作成します。
-<pre><code>package jpp.sample;
+<pre><code>package jpp.sample;　　　　//･･･※
 
 import net.vvakame.util.jsonpullparser.annotation.JsonKey;
 import net.vvakame.util.jsonpullparser.annotation.JsonModel;
@@ -92,11 +92,32 @@ public class Person {
 	"age": 25,
 	"gender": "男"
 }
-</pre><code>
+</pre></code>
 
-1. 作成するクラスに@JsonModelを付ける。
-2. 対象となるJSONのキーと同名のプロパティを作成し、@JsonKeyを付ける。
-3. setter及びgetterを作成する
+####作成手順
+1. 作成するクラスに@JsonModelアノテーションを付ける。
+※作成したクラスはパッケージに入れること。(入れないとエラーになる)
+
+2. 対象となるJSONのキーと同名のプロパティを作成し、@JsonKeyアノテーションを付ける。
+
+3. 2で作成したプロパティのsetter及びgetterを作成する。
+
+これでモデルクラスは完成です。
 
 ### Ⅳ:EclipseでAnnotationProcessingの設定
+1. プロジェクトを選択し右クリック→[Properties]を選択(alt+enterでも可)･･･プロパティ画面が開きます。
+
+2. [Java Compiler]→[Annotation Processing]を選択。開かれた画面で
+    * Enable project specific settings
+    * Enable annotation processing    
+の2つにチェックを入れ、[Aplly]を押す。　　　　
+
+
+3. [Annotation Processing]→[Factory Path]を選択。開かれた画面で[Add JRS...]をクリックしてⅠでインポートしたjarファイルにパスを通し、[Apply]を押す
+
 ### Ⅴ:生成されたファイルの確認
+1. Eclipseで指定したワークスペース→作成したプロジェクトのディレクトリに「.apt_generated」フォルダが出来ていることを確認する。
+
+2. 1のフォルダの内部にパッケージに合わせたフォルダが作成され、「クラス名+Gen.java」ファイルが作成されていることを確認する。
+
+これでパーサの準備は完了です。 
