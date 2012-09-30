@@ -5,14 +5,10 @@
 ## .jarファイルをダウンロードして利用する場合
 ※mavenを使う方法は別途
 ### 1:.jarファイルのダウンロード
-1. [こちら](https://github.com/vvakame/JsonPullParser/downloads)から「jsonpullparser-?.?.zip」をダウンロードする。(2012/09/17 現在の最新は1.4)
-
-2. ダウンロードしたzipファイルを解凍し以下が入っていることを確かめる。    
-    * jsonpullparser-apt-?.?.jar  
-    * jsonpullparser-core-?.?.jar  
+1. [こちら](http://search.maven.org/#search%7Cga%7C1%7Cg%3A%22net.vvakame%22)から「jsonpullparser-apt-?.?.jar」をと「jsonpullparser-core-?.?.jar」ダウンロードする。(2012/09/30 現在の最新は1.5)
 
 ### 2:BuildPathを通す
-1. JsonPullParserを利用するプロジェクトにlibフォルダを作成しI-2のjarファイルを配置する。
+1. JsonPullParserを利用するプロジェクトにlibフォルダを作成しダウンロードしたjarファイルを配置する。
 
 2. jarファイルを右クリック→[Build Path]→[Add to Build Path]を選択する。
 
