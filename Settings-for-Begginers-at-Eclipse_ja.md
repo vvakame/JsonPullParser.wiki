@@ -8,11 +8,14 @@
 1. [こちら](http://search.maven.org/#search%7Cga%7C1%7Cg%3A%22net.vvakame%22)から「jsonpullparser-apt-?.?.jar」をと「jsonpullparser-core-?.?.jar」ダウンロードする。(2012/09/30 現在の最新は1.5)
 
 ### 2:BuildPathを通す
-1. JsonPullParserを利用するプロジェクトにlibフォルダを作成しダウンロードしたjarファイルを配置する。
+1. JsonPullParserを利用するプロジェクトにlibフォルダを作成し、上でダウンロードしたjarファイルを配置する。(libフォルダはプロジェクトの形式に応じて適切なものを利用すること)
 
 2. jarファイルを右クリック→[Build Path]→[Add to Build Path]を選択する。
 
-3. 「Referenced　Library」が作成され中にI-2のjarファイルが入っていることを確認する。
+3. 「Referenced　Library」が作成され中にダウンロードしたjarファイルが入っていることを確認する。
+
+![ビルドパスを通した結果](https://github.com/vvakame/JsonPullParser/blob/gh-pages/resources/build_path.png )
+
 
 
 ### 3:パーサー用モデルクラスの作成
@@ -34,7 +37,7 @@ public class Person {
 	@JsonKey(decamelize = true)
 	private String gende;
 
-        //･･･3
+      //･･･3
 	/**
 	 * @return the name
 	 */
@@ -108,7 +111,8 @@ public class Person {
     * Enable annotation processing    　　
 
 
-3. [Annotation Processing]→[Factory Path]を選択。開かれた画面で[Add JRS...]をクリックしてⅠでインポートしたjarファイルにパスを通し、[Apply]を押す
+3. [Annotation Processing]→[Factory Path]を選択。開かれた画面で[Add JRS...]をクリックして
+「jsonpullparser-apt-?.?.jar」と「jsonpullparser-core-?.?.jar」にパスを通し、[Apply]を押す
 
 ### 5:生成されたファイルの確認
 1. Eclipseで指定したワークスペース→作成したプロジェクトのディレクトリに「.apt_generated」フォルダが出来ていることを確認する。
