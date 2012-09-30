@@ -1,3 +1,4 @@
+
 h2. 初心者による初心者のためのJsonPullParser導入方法
 
 ここではEclipseを使い始めたばかりの人や、プログラム初心者でも簡単にJsonPullParserを利用できるよう、セットアップの方法を解説します。
@@ -8,7 +9,7 @@ h2. .jarファイルをダウンロードして利用する場合
 
 h3. 1:.jarファイルのダウンロード
 
-1. [こちら](http://search.maven.org/#search%7Cga%7C1%7Cg%3A%22net.vvakame%22)から「jsonpullparser-apt-?.?.jar」と「jsonpullparser-core-?.?.jar」ダウンロードする。(2012/09/30 現在の最新は1.5)
+1. "こちら":http://search.maven.org/#search%7Cga%7C1%7Cg%3A%22net.vvakame%22 から「jsonpullparser-apt-?.?.jar」と「jsonpullparser-core-?.?.jar」ダウンロードする。(2012/09/30 現在の最新は1.5)
 
 h3. 2:BuildPathを通す
 
@@ -16,11 +17,12 @@ h3. 2:BuildPathを通す
 
 2. jarファイルを右クリック→[Build Path]→[Add to Build Path]を選択する。
 
-3. 「Referenced　Library」が作成され中にダウンロードしたjarファイルが入っていることを確認する。
+3. 「Referenced　Library」が作成され、中にダウンロードしたjarファイルが入っていることを確認する。
 
 !https://github.com/vvakame/JsonPullParser/raw/gh-pages/resources/build_path.png(ビルドパス)!
 
 h3. 3:パーサー用モデルクラスの作成
+
 以下のようなパーサのモデルとなるクラスを作成します。
 
 <pre><code>package jpp.sample;　　　　//･･･※
@@ -96,6 +98,7 @@ public class Person {
 </code></pre>
 
 h4. 作成手順
+
 1. 作成するクラスに@JsonModelアノテーションを付ける。
 ※作成したクラスはパッケージに入れること。(入れないとエラーになる)
 
@@ -106,6 +109,7 @@ h4. 作成手順
 これでモデルクラスは完成です。
 
 h3. 4:EclipseでAnnotationProcessingの設定
+
 1. プロジェクトを選択し右クリック→[Properties]を選択(alt+enterでも可)･･･プロパティ画面が開きます。
 
 2. [Java Compiler]→[Annotation Processing]を選択。開かれた画面で以下の2つにチェックを入れ、[Aplly]を押す
@@ -114,12 +118,14 @@ h3. 4:EclipseでAnnotationProcessingの設定
 
 !https://github.com/vvakame/JsonPullParser/raw/gh-pages/resources/AnnotationProcessing.png(設定画面)!
 
-3. [Annotation Processing]→[Factory Path]を選択。開かれた画面で[Add JRS...]をクリックして
-「jsonpullparser-apt-?.?.jar」と「jsonpullparser-core-?.?.jar」にパスを通し、[Apply]を押す
+3. [Annotation Processing]→[Factory Path]を選択。開かれた画面で[Enable project specific settings]にチェックを入れる。
 
-!https://github.com/vvakame/JsonPullParser/raw/gh-pages/resources/factory_path.png (設定画面)!
+4. 同じ画面で[Add JRS...]をクリックして「jsonpullparser-apt-?.?.jar」と「jsonpullparser-core-?.?.jar」にパスを通し、[Apply]を押す
+
+!https://github.com/vvakame/JsonPullParser/raw/gh-pages/resources/factory_path.png(設定画面)!
 
 h3. 5:生成されたファイルの確認
+
 1. Eclipseで指定したワークスペース→作成したプロジェクトのディレクトリに「.apt_generated」フォルダが出来ていることを確認する。
 
 2. 1のフォルダの内部にパッケージに合わせたフォルダが作成され、「クラス名+Gen.java」ファイルが作成されていることを確認する。
