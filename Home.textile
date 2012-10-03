@@ -1,5 +1,7 @@
 h1. JsonPullParser
 
+日本語は下の方にあります。 (For Japanese, look page bottom.)
+
 ***
 
 h2. Good JSON-POJO Mapper for your Java-code.
@@ -59,3 +61,11 @@ public class EntityTest {
 
 Please check "usage project":https://github.com/vvakame/JsonPullParser/tree/master/jsonpullparser-usage or "Android sample":https://github.com/vvakame/JsonPullParser/tree/master/jsonpullparser-android-sample .
 
+***
+
+h2. For japanese.
+
+[[JsonPullParser_ja|JsonPullParserについて]]
+[[Settings-for-Begginers-at-Eclipse_ja|簡単！Eclipseでの始め方]]
+[[Settings-for-IntelliJ-IDEA|簡単！IntelliJ IDEAでの始め方]]
+[[TokenConverter_ja|TokenConverterについて]]
