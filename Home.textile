@@ -65,7 +65,7 @@ Please check "usage project":https://github.com/vvakame/JsonPullParser/tree/mast
 
 h2. For japanese.
 
-[[JsonPullParser_ja|JsonPullParserについて]]
-[[Settings-for-Begginers-at-Eclipse_ja|簡単！Eclipseでの始め方]]
-[[Settings-for-IntelliJ-IDEA|簡単！IntelliJ IDEAでの始め方]]
-[[TokenConverter_ja|TokenConverterについて]]
+[[JsonPullParserについて|JsonPullParser_ja]]
+[[簡単！Eclipseでの始め方|Settings-for-Begginers-at-Eclipse_ja]]
+[[簡単！IntelliJ IDEAでの始め方|Settings-for-IntelliJ-IDEA]]
+[[TokenConverterについて|TokenConverter_ja]]
