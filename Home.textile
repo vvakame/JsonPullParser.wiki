@@ -61,6 +61,10 @@ public class EntityTest {
 
 Please check "usage project":https://github.com/vvakame/JsonPullParser/tree/master/jsonpullparser-usage or "Android sample":https://github.com/vvakame/JsonPullParser/tree/master/jsonpullparser-android-sample .
 
+h2. Articles
+
+* [[Settings for IntelliJ IDEA|Settings-for-IntelliJ-IDEA]]
+
 h2. Support
 
 Discussion and QA: "Google Group - en":https://groups.google.com/d/forum/jsonpullparser-users
@@ -72,7 +76,6 @@ Twitter: "@vvakame":https://twitter.com/vvakame (In English or Japanese)
 
 h2. For japanese.
 
-[[JsonPullParserについて|JsonPullParser_ja]]
-[[簡単！Eclipseでの始め方|Settings-for-Begginers-at-Eclipse_ja]]
-[[簡単！IntelliJ IDEAでの始め方|Settings-for-IntelliJ-IDEA]]
-[[TokenConverterについて|TokenConverter_ja]]
+* [[JsonPullParserについて|JsonPullParser_ja]]
+* [[簡単！Eclipseでの始め方|Settings-for-Begginers-at-Eclipse_ja]]
+* [[TokenConverterについて|TokenConverter_ja]]
