@@ -1,1 +1,61 @@
-[[JsonPullParser_ja]]
+h1. JsonPullParser
+
+***
+
+h2. Good JSON-POJO Mapper for your Java-code.
+
+Create POJO
+```java
+@JsonModel
+public class Entity {
+  @JsonKey
+  String foo;
+
+  @JsonKey
+  int bar;
+
+  public String getFoo() {
+    return foo;
+  }
+
+  public void setFoo(String foo) {
+    this.foo = foo;
+  }
+
+  public int getBar() {
+    return bar;
+  }
+
+  public void setBar(int bar) {
+    this.bar = bar;
+  }
+}
+```
+
+Auto generate a mapper class from the Annotations. You can easily use.
+```java
+public class EntityTest {
+  @Test
+  public void jsonToPojo() throws IOException, JsonFormatException {
+    Entity entity = EntityGen.get("{\"foo\":\"1st\",\"bar\":2}");
+
+    assertThat(entity.getFoo(), is("1st"));
+    assertThat(entity.getBar(), is(2));
+  }
+
+  @Test
+  public void pojoToJson() throws IOException, JsonFormatException {
+    Entity entity = new Entity();
+    entity.setFoo("3rd");
+    entity.setBar(4);
+
+    Writer writer = new StringWriter();
+    EntityGen.encode(writer, entity);
+
+    assertThat(writer.toString(), is("{\"foo\":\"3rd\",\"bar\":4}"));
+  }
+}
+```
+
+Please check "usage project":https://github.com/vvakame/JsonPullParser/tree/master/jsonpullparser-usage or "Android sample":https://github.com/vvakame/JsonPullParser/tree/master/jsonpullparser-android-sample .
+
