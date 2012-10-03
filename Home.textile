@@ -61,6 +61,13 @@ public class EntityTest {
 
 Please check "usage project":https://github.com/vvakame/JsonPullParser/tree/master/jsonpullparser-usage or "Android sample":https://github.com/vvakame/JsonPullParser/tree/master/jsonpullparser-android-sample .
 
+h2. Support
+
+Discussion and QA: "Google Group(en)":https://groups.google.com/d/forum/jsonpullparser-users
+Discussion and QA: "Google Group(ja)":https://groups.google.com/d/forum/jsonpullparser-japan
+Report bugs at "GitHub":https://github.com/vvakame/JsonPullParser/issues?state=open (In English or Japanese)
+Twitter: "@vvakame":https://twitter.com/vvakame (In English or Japanese)
+
 ***
 
 h2. For japanese.
