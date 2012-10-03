@@ -1,4 +1,3 @@
-
 h2. 初心者による初心者のためのJsonPullParser導入方法
 
 ここではEclipseを使い始めたばかりの人や、プログラム初心者でも簡単にJsonPullParserを利用できるよう、セットアップの方法を解説します。
@@ -13,13 +12,11 @@ h3. 1:.jarファイルのダウンロード
 
 h3. 2:BuildPathを通す
 
-1. JsonPullParserを利用するプロジェクトにlibフォルダを作成し、上でダウンロードしたjarファイルを配置する。(libフォルダはプロジェクトの形式に応じて適切なものを利用すること)
-
-2. jarファイルを右クリック→[Build Path]→[Add to Build Path]を選択する。
-
-3. 「Referenced　Library」が作成され、中にダウンロードしたjarファイルが入っていることを確認する。
-
+# JsonPullParserを利用するプロジェクトにlibsフォルダを作成し、上でダウンロードしたjsonpullparser-core-?.?.jarを配置する。(libsフォルダはプロジェクトの形式に応じて適切なものを利用すること)
+# jsonpullparser-core-?.?.jarを右クリック→[Build Path]→[Add to Build Path]を選択する。
+# 「Referenced　Library」が作成され、中にダウンロードしたjarファイルが入っていることを確認する。
 !https://github.com/vvakame/JsonPullParser/raw/gh-pages/resources/build_path.png(ビルドパス)!
+# JsonPullParserを利用するプロジェクトにfactoryフォルダを作成し、上でダウンロードしたjsonpullparser-apt-?.?.jarを配置する。
 
 h3. 3:パーサー用モデルクラスの作成
 
@@ -99,35 +96,27 @@ public class Person {
 
 h4. 作成手順
 
-1. 作成するクラスに@JsonModelアノテーションを付ける。
+# 作成するクラスに@JsonModelアノテーションを付ける。
 ※作成したクラスはパッケージに入れること。(入れないとエラーになる)
-
-2. 対象となるJSONのキーと同名のプロパティを作成し、@JsonKeyアノテーションを付ける。
-
-3. 2で作成したプロパティのsetter及びgetterを作成する。
+# 対象となるJSONのキーと同名のプロパティを作成し、@JsonKeyアノテーションを付ける。
+# 2で作成したプロパティのsetter及びgetterを作成する。
 
 これでモデルクラスは完成です。
 
 h3. 4:EclipseでAnnotationProcessingの設定
 
-1. プロジェクトを選択し右クリック→[Properties]を選択(alt+enterでも可)･･･プロパティ画面が開きます。
-
-2. [Java Compiler]→[Annotation Processing]を選択。開かれた画面で以下の2つにチェックを入れ、[Aplly]を押す
-    * Enable project specific settings
-    * Enable annotation processing    　　
-
+# プロジェクトを選択し右クリック→[Properties]を選択(alt+enterでも可)･･･プロパティ画面が開きます。
+# [Java Compiler]→[Annotation Processing]を選択。開かれた画面で以下の2つにチェックを入れ、[Aplly]を押す
+## Enable project specific settings
+## Enable annotation processing    　　
 !https://github.com/vvakame/JsonPullParser/raw/gh-pages/resources/AnnotationProcessing.png(設定画面)!
-
-3. [Annotation Processing]→[Factory Path]を選択。開かれた画面で[Enable project specific settings]にチェックを入れる。
-
-4. 同じ画面で[Add JRS...]をクリックして「jsonpullparser-apt-?.?.jar」と「jsonpullparser-core-?.?.jar」にパスを通し、[Apply]を押す
-
+# [Annotation Processing]→[Factory Path]を選択。開かれた画面で[Enable project specific settings]にチェックを入れる。
+# 同じ画面で[Add JARS...]をクリックして「jsonpullparser-apt-?.?.jar」をファクトリとして指定し、[Apply]を押す
 !https://github.com/vvakame/JsonPullParser/raw/gh-pages/resources/factory_path.png(設定画面)!
 
 h3. 5:生成されたファイルの確認
 
-1. Eclipseで指定したワークスペース→作成したプロジェクトのディレクトリに「.apt_generated」フォルダが出来ていることを確認する。
-
-2. 1のフォルダの内部にパッケージに合わせたフォルダが作成され、「クラス名+Gen.java」ファイルが作成されていることを確認する。
+# Eclipseで指定したワークスペース→作成したプロジェクトのディレクトリに「.apt_generated」フォルダが出来ていることを確認する。
+# 1のフォルダの内部にパッケージに合わせたフォルダが作成され、「クラス名+Gen.java」ファイルが作成されていることを確認する。
 
 これでパーサの準備は完了です。 
