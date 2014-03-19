@@ -12,7 +12,10 @@ Annotationと組み合わせることで、簡単にJSONとJavaのクラスを�
 
 h2. 入手先
 
-"ダウンロード":https://github.com/vvakame/JsonPullParser/downloads もしくは maven
+* "maven":#maven を参照
+* もしくは Maven Central Repository からjarファイルをダウンロード(*非推奨*)
+** "jsonpullparser-apt 1.6.2":http://search.maven.org/#artifactdetails%7Cnet.vvakame%7Cjsonpullparser-apt%7C1.6.2%7Cjar
+** "jsonpullparser-core 1.6.2":http://search.maven.org/#artifactdetails%7Cnet.vvakame%7Cjsonpullparser-core%7C1.6.2%7Cjar
 
 h2. コード例
 
