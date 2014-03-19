@@ -64,6 +64,7 @@ Please check "usage project":https://github.com/vvakame/JsonPullParser/tree/mast
 h2. Articles
 
 * [[Settings for IntelliJ IDEA|Settings-for-IntelliJ-IDEA]]
+* [[Quick Start Guide for Android Studio|Quick-Start-Guide-for-Android-Studio]]
 
 h2. Support
 
