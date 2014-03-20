@@ -79,7 +79,7 @@ Compile or rebuild your app module from Android Studio's menu:
 Then, mapper classes will be generated.
 
 ## Use mapper classes
-Mapper classes are generated with the prefix 'Gen'.
+Mapper classes are generated with the suffix 'Gen'.
 ```java
 public class EntityTest {
   @Test
