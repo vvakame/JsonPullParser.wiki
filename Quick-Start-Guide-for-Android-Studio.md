@@ -5,14 +5,14 @@
 
 ## Edit your 'build.gradle'
 
-Add the [gradle-android-apt-plugin](https://github.com/uPhyca/gradle-android-apt-plugin) to your `buildscript`'s `dependencies` section:
+Add the [android-apt plugin](https://bitbucket.org/hvisser/android-apt) to your `buildscript`'s `dependencies` section:
 ```groovy
-classpath 'com.uphyca.gradle:gradle-android-apt-plugin:0.9.+'
+classpath 'com.neenbedankt.gradle.plugins:android-apt:1.6'
 ```
 
 Apply the `android-apt` plugin:
 ```groovy
-apply plugin: 'android-apt'
+apply plugin: 'com.neenbedankt.android-apt'
 ```
 
 Add annotation processors dependencies using the `apt` configuration:
