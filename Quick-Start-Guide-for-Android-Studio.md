@@ -20,6 +20,13 @@ Add annotation processors dependencies using the `apt` configuration:
 compile 'net.vvakame:jsonpullparser-core:1.6.+'
 apt 'net.vvakame:jsonpullparser-apt:1.6.+'
 ```
+If the following message is displayed:  
+`android-apt plugin is incompatible with the Android Gradle plugin.  Please use 'annotationProcessor' configuration instead.`  
+`Configuration 'compile' is obsolete and has been replaced with 'implementation' and 'api'.`
+```groovy
+implementation 'net.vvakame:jsonpullparser-core:1.6.+'
+annotationProcessor 'net.vvakame:jsonpullparser-apt:1.6.+'
+```
 
 Click `Sync Project with Gradle Files` button:
 
